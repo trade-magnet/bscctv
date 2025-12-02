@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Site CCTV | 24/7 Construction Site Security Melbourne</title>
+    <meta name="description" content="Secure your construction site with 24/7 solar-powered CCTV monitoring. Prevent theft and vandalism in Melbourne. Get a quote today.">
+    <link rel="stylesheet" href="src/style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- SECTION: 01-header.html -->
+<!-- Pre-Header Bar -->
+<div class="pre-header">
+    <div class="container pre-header-container">
+        <div class="pre-header-content">
+            <span class="pre-header-text">🛒 Shop our CCTV systems online</span>
+            <a href="#" class="pre-header-link">Visit Shop →</a>
+        </div>
+    </div>
+</div>
+
+<header class="site-header">
+    <div class="container header-container">
+        <div class="logo">
+            <a href="#">
+                <img src="public/images/smalllogo.png" alt="BSCCTV Logo" class="header-logo">
+            </a>
+        </div>
+        <button id="menu-toggle" class="mobile-menu-toggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+        <nav class="nav-links">
+            <ul>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#cta" class="btn btn-primary nav-cta">Get Quote</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<!-- SECTION: 02-hero.html -->
+<section id="hero" class="hero-section">
+    <style>
+        .hero-section {
+            padding: 0 !important;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .hero-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 600px;
+            width: 100%;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            background-color: var(--brand-white);
+            padding-left: max(20px, calc((100vw - 1200px) / 2));
+        }
+
+        .hero-content-inner {
+            max-width: 600px;
+            padding: 80px 60px 80px 0;
+        }
+
+        .hero-image-bg {
+            position: relative;
+            background-image: url('public/images/Builders-Eye-Twin-Cropped-3.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .hero-image-bg:hover {
+            transform: scale(1.02);
+        }
+
+        .hero-image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.3) 100%);
+            transition: background 0.3s ease;
+            pointer-events: none;
+        }
+
+        .hero-image-bg:hover .hero-image-overlay {
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.05) 0%, rgba(0, 0, 0, 0.2) 100%);
+        }
+    </style>
+    <div class="hero-wrapper">
+        <div class="hero-content">
+            <div class="hero-content-inner">
+                <h1>24/7 Building Site CCTV for Melbourne Construction Projects</h1>
+                <p class="hero-subtitle">Secure your site, prevent theft, and monitor progress with our solar-powered,
+                    rapid-deployment CCTV towers.</p>
+                <div class="hero-actions">
+                    <a href="#cta" class="btn btn-primary">Request a Quote</a>
+                    <a href="#features" class="btn btn-secondary">View System Features</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image-bg">
+            <div class="hero-image-overlay"></div>
+        </div>
+    </div>
+</section>
+<!-- SECTION: 03-overview.html -->
+<section id="overview" class="overview-section">
+    <div class="container">
+        <div class="overview-grid">
+            <!-- Row 1: Two columns -->
+            <div class="overview-text">
+                <h2>Built for Builders, Developers & Contractors</h2>
+                <p>Construction site theft and vandalism cost Australian businesses millions every year. Our autonomous
+                    CCTV systems provide a robust, 24/7 security solution that requires no mains power or internet
+                    connection.</p>
+            </div>
+            <div class="overview-points">
+                <div class="point-item">
+                    <span class="point-icon">✓</span>
+                    <span>Rapid 24-hour deployment across Melbourne</span>
+                </div>
+                <div class="point-item">
+                    <span class="point-icon">✓</span>
+                    <span>No power or internet required - 100% solar</span>
+                </div>
+                <div class="point-item">
+                    <span class="point-icon">✓</span>
+                    <span>Live monitoring from your phone, anywhere</span>
+                </div>
+                <div class="point-item">
+                    <span class="point-icon">✓</span>
+                    <span>Active deterrence with sirens and strobe lights</span>
+                </div>
+            </div>
+
+            <!-- Row 2: Full-width video -->
+            <div class="overview-video">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/wgr-qrn7_RI" title="BSCCTV Demo Video" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- SECTION: 04-services.html -->
+<section id="services" class="services-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Security Solutions</h2>
+            <p>Comprehensive site monitoring tailored to your project's needs.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card fade-in-up" style="background-image: url('public/images/product-closeup.jpg');">
+                <div class="service-overlay"></div>
+                <div class="service-content">
+                    <div class="service-icon">
+                        <span style="font-size: 2.5rem;">📷</span>
+                    </div>
+                    <h3>Builders Eye Solar CCTV</h3>
+                    <p>Our flagship autonomous unit. High-resolution monitoring, 100% solar powered.</p>
+                </div>
+            </div>
+            <div class="service-card fade-in-up" style="background-image: url('public/images/hero-tower.jpg');">
+                <div class="service-overlay"></div>
+                <div class="service-content">
+                    <div class="service-icon">
+                        <span style="font-size: 2.5rem;">👁️</span>
+                    </div>
+                    <h3>Builders Eye Twin</h3>
+                    <p>Dual-camera setup for maximum coverage. Ideal for larger sites.</p>
+                </div>
+            </div>
+            <div class="service-card fade-in-up" style="background-image: url('public/images/monitoring-app.jpg');">
+                <div class="service-overlay"></div>
+                <div class="service-content">
+                    <div class="service-icon">
+                        <span style="font-size: 2.5rem;">📱</span>
+                    </div>
+                    <h3>24/7 Monitoring & Alerts</h3>
+                    <p>Smart notification alerts sent directly to you. Optional 24/7 monitoring.</p>
+                </div>
+            </div>
+            <div class="service-card fade-in-up" style="background-image: url('public/images/night-vision.jpg');">
+                <div class="service-overlay"></div>
+                <div class="service-content">
+                    <div class="service-icon">
+                        <span style="font-size: 2.5rem;">🌙</span>
+                    </div>
+                    <h3>HD Night Vision</h3>
+                    <p>Crystal clear infrared night vision ensures 24/7 protection in total darkness.</p>
+                </div>
+            </div>
+            <div class="service-card fade-in-up" style="background-image: url('public/images/product-closeup.jpg');">
+                <div class="service-overlay"></div>
+                <div class="service-content">
+                    <div class="service-icon">
+                        <span style="font-size: 2.5rem;">📊</span>
+                    </div>
+                    <h3>Time-Lapse Recording</h3>
+                    <p>Capture your project's progress from start to finish with HD time-lapse video.</p>
+                </div>
+            </div>
+            <div class="service-card fade-in-up" style="background-image: url('public/images/hero-tower.jpg');">
+                <div class="service-overlay"></div>
+                <div class="service-content">
+                    <div class="service-icon">
+                        <span style="font-size: 2.5rem;">💰</span>
+                    </div>
+                    <h3>Flexible Hire & Buy</h3>
+                    <p>Hire from just $50 p/w or purchase outright from $2300.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- SECTION: 05-features.html -->
+<section id="features" class="features-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Why Choose Our System?</h2>
+            <p>Advanced technology designed specifically for the harsh Australian construction environment.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card fade-in-up">
+                <div class="feature-icon-wrapper">
+                    <div class="feature-icon">🚀</div>
+                </div>
+                <div class="feature-content">
+                    <h3>Rapid Deployment</h3>
+                    <p>We can have your site secured within 24 hours. Our team handles full installation and setup
+                        across Melbourne.</p>
+                </div>
+            </div>
+            <div class="feature-card fade-in-up">
+                <div class="feature-icon-wrapper">
+                    <div class="feature-icon">🚨</div>
+                </div>
+                <div class="feature-content">
+                    <h3>Perimeter Guard</h3>
+                    <p>Active deterrence system with onsite siren and strobe lights to immediately scare off intruders
+                        upon detection.</p>
+                </div>
+            </div>
+            <div class="feature-card fade-in-up">
+                <div class="feature-icon-wrapper">
+                    <div class="feature-icon">🔋</div>
+                </div>
+                <div class="feature-content">
+                    <h3>100% Solar Powered</h3>
+                    <p>Reliable off-grid operation. No mains power or internet connection required for 24/7 protection.
+                    </p>
+                </div>
+            </div>
+            <div class="feature-card fade-in-up">
+                <div class="feature-icon-wrapper">
+                    <div class="feature-icon">📱</div>
+                </div>
+                <div class="feature-content">
+                    <h3>Smart App Access</h3>
+                    <p>Monitor multiple sites from a single app. Receive instant smart alerts when movement is detected.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- SECTION: 06-how-it-works.html -->
+<section id="how-it-works" class="how-it-works-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>How It Works</h2>
+            <p>Simple 4-step process to secure your site.</p>
+        </div>
+        <div class="steps-container">
+            <div class="step-item">
+                <div class="step-number">1</div>
+                <h3>Request Quote</h3>
+                <p>Contact us for a free site assessment and quote tailored to your project.</p>
+            </div>
+            <div class="step-item">
+                <div class="step-number">2</div>
+                <h3>System Design</h3>
+                <p>We design a CCTV layout that maximizes coverage and eliminates blind spots.</p>
+            </div>
+            <div class="step-item">
+                <div class="step-number">3</div>
+                <h3>Installation</h3>
+                <p>Our team installs and activates the solar towers. No power or internet needed.</p>
+            </div>
+            <div class="step-item">
+                <div class="step-number">4</div>
+                <h3>Monitoring</h3>
+                <p>Your site is monitored 24/7. Any intrusion triggers an immediate response.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- SECTION: 07-testimonials.html -->
+<section id="testimonials" class="testimonials-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>What Our Clients Say</h2>
+            <p>Trusted by Melbourne's leading builders.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p class="quote">"Since installing the solar towers, we haven't had a single theft. The peace of mind is
+                    worth every cent."</p>
+                <div class="author">
+                    <strong>John Smith</strong>
+                    <span>Site Manager, Apex Constructions</span>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="quote">"Incredible service. They had the system up and running the day after we called. Highly
+                    recommend."</p>
+                <div class="author">
+                    <strong>Sarah Jenkins</strong>
+                    <span>Project Director, Urban Build</span>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="quote">"The app is great. I can check on the site from home on weekends and know everything is
+                    secure."</p>
+                <div class="author">
+                    <strong>Mike Ross</strong>
+                    <span>Director, Ross Developments</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- SECTION: 08-gallery.html -->
+<section id="gallery" class="gallery-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>See It In Action</h2>
+            <p>Our units deployed on sites across Melbourne.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="public/images/hero-tower.jpg" alt="CCTV Tower Deployment">
+            </div>
+            <div class="gallery-item">
+                <img src="public/images/night-vision.jpg" alt="Night Vision Capability">
+            </div>
+            <div class="gallery-item">
+                <img src="public/images/monitoring-app.jpg" alt="Remote Site Monitoring">
+            </div>
+            <div class="gallery-item">
+                <img src="public/images/product-closeup.jpg" alt="Construction Progress">
+            </div>
+        </div>
+    </div>
+</section>
+<!-- SECTION: 09-faq.html -->
+<section id="faq" class="faq-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Frequently Asked Questions</h2>
+            <p>Everything you need to know before getting started.</p>
+        </div>
+        <div class="faq-container">
+            <!-- Pricing Questions -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    How much does it cost to hire a CCTV system?
+                    <span class="toggle-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Our hire rates start from just <strong>$50 per week (incl. GST)</strong> for the Builders Eye
+                        Solar CCTV. The Builders Eye Twin (dual camera) and Builders Eye Pro are priced competitively
+                        based on your specific needs. Contact us for a custom quote tailored to your site requirements.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I purchase a system outright instead of hiring?
+                    <span class="toggle-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes! You can purchase systems outright starting from <strong>$2,300</strong>. Visit our <a
+                            href="#" style="color: var(--brand-orange); font-weight: 600;">online shop</a> to browse
+                        available models and pricing, or contact us for bulk orders and custom configurations.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Is there a minimum hire period or contract term?
+                    <span class="toggle-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We offer flexible hire terms with <strong>no long-term contracts required</strong>. Hire weekly,
+                        monthly, or for the duration of your project. Simply give us notice when you're ready to return
+                        the unit.</p>
+                </div>
+            </div>
+
+            <!-- System Selection Questions -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    Which system is right for my construction site?
+                    <span class="toggle-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p><strong>Builders Eye Solar CCTV:</strong> Perfect for small to medium sites (up to 2,000m²).
+                        Single camera with 360° coverage.<br><br>
+                        <strong>Builders Eye Twin:</strong> Ideal for larger sites or areas requiring dual-angle
+                        monitoring. Two cameras for comprehensive coverage.<br><br>
+                        <strong>Builders Eye Pro:</strong> Our premium solution with enhanced features for high-security
+                        requirements and multi-site monitoring.<br><br>
+                        Not sure? Contact us for a free site assessment and recommendation.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    What's the difference between the Builders Eye models?
+                    <span class="toggle-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>All models feature solar power, HD recording, and remote access. Key differences:<br><br>
+                        • <strong>Solar CCTV:</strong> 1 camera, standard features, best value<br>
+                        • <strong>Twin:</strong> 2 cameras, wider coverage, ideal for larger sites<br>
+                        • <strong>Pro:</strong> Enhanced resolution, advanced analytics, priority support, and extended
+                        storage</p>
+                </div>
+            </div>
+
+            <!-- Features Questions -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    Does the system have lights and sirens for deterrence?
+                    <span class="toggle-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes! All our systems include our <strong>Perimeter Guard</strong> feature with onsite strobe
+                        lights and a loud siren that activates when motion is detected. This immediately scares off
+                        intruders and alerts nearby personnel. You can customize sensitivity and activation zones via
+                        the app.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I access the cameras remotely from my phone?
+                    <span class="toggle-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Absolutely! All systems include <strong>Smart App Access</strong>. Download our free app (iOS &
+                        Android) to view live feeds, receive instant alerts, review recorded footage, and control
+                        settings from anywhere in the world. Monitor multiple sites from a single app.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Do I need power or internet on site?
+                    <span class="toggle-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No! Our units are <strong>100% solar-powered</strong> with battery backup and built-in 4G
+                        connectivity. They're designed to run autonomously 24/7 without any external power or internet
+                        connection required.</p>
+                </div>
+            </div>
+
+            <!-- Service & Installation -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    How quickly can you install a system?
+                    <span class="toggle-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We offer <strong>rapid deployment within 24 hours</strong> for most Melbourne metro sites. Our
+                        team handles full installation and setup - you'll be secured and monitoring the same day or next
+                        business day after confirmation.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    What areas do you service?
+                    <span class="toggle-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We primarily service <strong>Melbourne and the greater metropolitan area</strong>, as well as
+                        regional Victoria. For sites outside these areas, please contact us to discuss availability and
+                        any additional travel costs.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Is there 24/7 monitoring available?
+                    <span class="toggle-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes! We offer optional <strong>24/7 professional monitoring</strong> through our Melbourne-based
+                        control room. Our team monitors your site around the clock and can dispatch security or
+                        emergency services if required. This is available as an add-on service.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    What happens if the unit is damaged or stolen?
+                    <span class="toggle-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>All hire units are covered by our standard insurance. Accidental damage during normal use is
+                        included. For theft or vandalism, we'll work with you to file a report. Optional additional
+                        coverage is available for high-risk sites.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- SECTION: 10-cta.html -->
+<section id="cta" class="cta-section">
+    <div class="container cta-container">
+        <h2>Ready to Secure Your Site?</h2>
+        <p>Don't wait for a theft to happen. Protect your assets today with our reliable CCTV solutions.</p>
+        <div class="cta-buttons">
+            <a href="#" class="btn btn-primary btn-large">Get a Fast Quote</a>
+            <a href="tel:1300000000" class="btn btn-secondary btn-large">Call 1300 000 000</a>
+        </div>
+    </div>
+</section>
+<!-- SECTION: 11-footer.html -->
+<footer class="site-footer">
+    <div class="container footer-container">
+        <div class="footer-col">
+            <img src="public/images/smalllogo.png" alt="BSCCTV Logo" class="footer-logo">
+            <p>Professional building site security solutions for Melbourne construction projects.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+                <li>Phone: 1300 000 000</li>
+                <li>Email: info@bscctv.com.au</li>
+                <li>Location: Melbourne, VIC</li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Building Site CCTV. All rights reserved.</p>
+    </div>
+</footer>
+
+
+    <script src="src/script.js"></script>
+</body>
+</html>

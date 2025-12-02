@@ -1,0 +1,73 @@
+<section id="hero" class="hero-section">
+    <style>
+        .hero-section {
+            padding: 0 !important;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .hero-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 600px;
+            width: 100%;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            background-color: var(--brand-white);
+            padding-left: max(20px, calc((100vw - 1200px) / 2));
+        }
+
+        .hero-content-inner {
+            max-width: 600px;
+            padding: 80px 60px 80px 0;
+        }
+
+        .hero-image-bg {
+            position: relative;
+            background-image: url('public/images/Builders-Eye-Twin-Cropped-3.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .hero-image-bg:hover {
+            transform: scale(1.02);
+        }
+
+        .hero-image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.3) 100%);
+            transition: background 0.3s ease;
+            pointer-events: none;
+        }
+
+        .hero-image-bg:hover .hero-image-overlay {
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.05) 0%, rgba(0, 0, 0, 0.2) 100%);
+        }
+    </style>
+    <div class="hero-wrapper">
+        <div class="hero-content">
+            <div class="hero-content-inner">
+                <h1>24/7 Building Site CCTV for Melbourne Construction Projects</h1>
+                <p class="hero-subtitle">Secure your site, prevent theft, and monitor progress with our solar-powered,
+                    rapid-deployment CCTV towers.</p>
+                <div class="hero-actions">
+                    <a href="#cta" class="btn btn-primary">Request a Quote</a>
+                    <a href="#features" class="btn btn-secondary">View System Features</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image-bg">
+            <div class="hero-image-overlay"></div>
+        </div>
+    </div>
+</section>
